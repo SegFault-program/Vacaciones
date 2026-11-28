@@ -73,7 +73,9 @@ main {
 }
 
 .simply-section {
-	background: #fff;
+	background: rgba(255, 255, 255, 0.5);
+	backdrop-filter: blur(6px);
+	border: 1px solid rgba(255, 255, 255, 0.7);
 	width: 180px;
 	height: 180px;
 	border-radius: 5px;
